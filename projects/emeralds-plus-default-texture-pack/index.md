@@ -16,27 +16,27 @@ Contains the default texture files for Emeralds Plus so creators can inspect and
 |---|---|
 | Type | Resource pack |
 | Loader | minecraft |
-| Minecraft versions | 26.1.x , 26.2 , 26.3 |
-| Downloads | 141|
-| Latest version | 3.3.0|
-| Listed versions | 3.3.0 , 3.2.0 , 3.1.0 , 3.0.0 , 2.1.0 , 2.0.0 , 1.0.0 , 0.9.2 , 0.9.1 , 0.9.0|
-| Last update | 2026-11-28 |
+| Minecraft versions | 26.1.x , 26.2 , 26.3 , 26.4 |
+| Downloads | 173|
+| Latest version | 3.4.0|
+| Listed versions | 3.4.0 , 3.3.0 , 3.2.0 , 3.1.0 , 3.0.0 , 2.1.0 , 2.0.0 , 1.0.0 , 0.9.2 , 0.9.1 , 0.9.0|
+| Last update | 2026-12-19 |
 | Issues | [GitHub Issues](https://github.com/Mano-Craft/Emeralds-plus/issues) |
 
 ## 📝 Latest Changelog
 
 <section class="mc-changelog-box" markdown="1">
 <p class="mc-changelog-label">Latest Modrinth changelog</p>
-<p class="mc-changelog-version">Version 3.3.0</p>
+<p class="mc-changelog-version">Version 3.4.0</p>
 
 # Changes
 
-- Added 30 new lange entries for custom advancements for milestones within the mod
-- Adjusted/supplemented missing/incorrect language entries
+- Added 26.4 support
+- Added 3D Textures for the Emerald Shield
 
 <details>
 <summary><b>Basic Information</b></summary>
-- I recommend to use the 3.3.0 mod file for this version
+- I recommend to use the 3.3.0 or the 3.4.0 mod file for this version
 - I recommend to install [the mod](https://modrinth.com/mod/emeraldsplus), otherwise the texture pack will do nothing.
 </details>
 

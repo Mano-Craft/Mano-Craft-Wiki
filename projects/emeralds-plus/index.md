@@ -16,11 +16,11 @@ Adds emerald armor, emerald tools, and an Emerald Upgrade template for a gear ti
 |---|---|
 | Type | Mod |
 | Loader | fabric |
-| Minecraft versions | 26.1.x , 26.2 , 26.3 |
-| Downloads | 567|
-| Latest version | 3.3.0|
-| Listed versions | 3.3.0 , 3.2.0 , 3.1.0 , 3.0.0 , 2.1.0 , 2.0.0 , 1.0.0 , 0.9.2 , 0.9.1 , 0.9.0|
-| Last update | 2026-11-28 |
+| Minecraft versions | 26.1.x , 26.2 , 26.3 , 26.4 |
+| Downloads | 785|
+| Latest version | 3.4.0|
+| Listed versions | 3.4.0 , 3.3.0 , 3.2.0 , 3.1.0 , 3.0.0 , 2.1.0 , 2.0.0 , 1.0.0 , 0.9.2 , 0.9.1 , 0.9.0|
+| Last update | 2026-12-19 |
 | Issues | [GitHub Issues](https://github.com/Mano-Craft/Emeralds-plus/issues) |
 
 ## 📝 Latest Changelog
@@ -28,195 +28,18 @@ Adds emerald armor, emerald tools, and an Emerald Upgrade template for a gear ti
 
 <section class="mc-changelog-box" markdown="1">
 <p class="mc-changelog-label">Latest Modrinth changelog</p>
-<p class="mc-changelog-version">Version 3.3.0</p>
+<p class="mc-changelog-version">Version 3.4.0</p>
 
 # Changes
 
-- Added 30 new, custom advancements for milestones within the mod
-- Adjusted/supplemented missing/incorrect language entries
-<details>
-<summary><b>🏆 Advancements</b></summary>
+- Bugfixes
+- Added the ability to place a banner on an emerald shield
+- Made the Emerald Shield 3D like the normal shield
 
-#### 💚 Emeralds Plus
+## Fixed Bugs 
 
-The start of something different
-
----
-
-#### 🔨 A Greener Future
-
-Obtain an Emerald Upgrade
-
----
-
-#### 📚 Duper
-
-Duplicate an Emerald Upgrade
-
----
-
-#### 💎 More than diamonds
-
-Upgrade something to Emerald level
-
----
-
-#### ⚔️ A Precious Weapon
-
-Obtain an Emerald Sword
-
----
-
-#### 🪓 A Cut Above
-
-Obtain an Emerald Axe
-
----
-
-#### ⛏️ Isn't it Emerald Pick?
-
-Obtain an Emerald Pickaxe
-
----
-
-#### ⚒️ Digging for Riches
-
-Obtain an Emerald Shovel
-
----
-
-#### 🌾 A Greener Thumb
-
-Obtain an Emerald Hoe
-
----
-
-#### 👗 Dressed to Impress
-
-Obtain your first Emerald Armor Piece
-
----
-
-#### 🛡️ A Shiny Defense
-
-Obtain an Emerald Shield
-
----
-
-#### ⚔️ A better Iron Golem
-
-Damage an Villager enemie with Village Protector
-
----
-
-#### 💰 A Good Business
-
-Use Trade Luck to get Hero of The Village
-
----
-
-#### 🌲 Timber!
-
-Use Level 1 of Insta tree to mine a tree
-
----
-
-#### 🌳 Timber! Again!
-
-Use Level 2 of Insta tree to mine a tree
-
----
-
-#### 🌴 Forest? What Forest?
-
-Use Level 3 of Insta tree to mine a tree
-
----
-
-#### ⚒️ One for the Whole Vein
-
-Use Vein-Miner to mine a whole vein
-
----
-
-#### 🔥 Bake your Materials
-
-Auto smelt an item using Smelted
-
----
-
-#### 🪨 Breaking the limits
-
-Use Multi-Break Level 1 to Mine 2 blocks at once
-
----
-
-#### 🧱 Breaking Mastery
-
-Use Multi-Break Level 2 to Mine 4 blocks at once
-
----
-
-#### 🛖 Expert Excavator
-
-Use Multi-Break Level 3 to Mine 9 blocks at once
-
----
-
-#### 💣 Master of Destruction
-
-Use Multi-Break Level 4 to Mine 8 blocks at once
-
----
-
-#### 🏔️ The Ultimate Breaker
-
-Use Multi-Break Level 5 to Mine 18 blocks at once
-
----
-
-#### 🦴 Bone Appétit
-
-Get a bone using Fast Farm
-
----
-
-#### 🪖 Cover Me in Emeralds
-
-Obtain a full Emerald Armor
-
----
-
-#### ⛓️ A heart out of iron
-
-Protect your body from the damage of an iron golem using golem protection
-
----
-
-#### 🛡️ The New Iron Golem
-
-Protect your body from village enemies with Village Protection
-
----
-
-#### 🪂 Not Today, Gravity!
-
-Use your Emerald Shield to block fall damage
-
----
-
-#### 🪶 Feather Falling?
-
-Block fall damage using the Feather Shield Enchantment
-
----
-
-#### 🗃️ The Emerald Collection
-
-Obtain every item of the Emeralds Plus Mod
-
----
-</details>
+- Fixed that the player dropped an item twice every time
+- Fixed that armor trims didn't load every time
 
 </section>
 
@@ -252,7 +75,7 @@ Emerald equipment is balanced to be **stronger than Diamond** but **slightly wea
 
 ##  🔧 Building the Mod on his own
 
-- If You want to build the mod and change it for yourselfes use.You have to download [The Source Code](https://github.com/Mano-Craft/Emeralds-plus) for the version you want to change.Then You have to open the project in the program you use to code.And if you are finished with coding do ``gradle build`` and try playing the mod(The Source code is only for version 26.1.x).
+- If You want to build the mod and change it for yourselfes use.You have to download [The Source Code](https://github.com/Mano-Craft/Emeralds-plus) for the version you want to change.Then You have to open the project in the program you use to code.And if you are finished with coding do ``gradle build`` and try playing the mod.
 - If you only want to change the textures just download the [default texture pack](https://modrinth.com/resourcepack/emeraldsplusdefaulttexturepack) and change there textures.I recomment to use the same mod version as the texture pack
 
 ---
@@ -563,7 +386,7 @@ An iron golem does 20% less damage per enchanted armor piece so if you have your
 | Emerald Nautilus Armor | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Emerald Spear | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Bugfixes | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Minecraft 26.4 Support | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Minecraft 26.4 Support | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Custom Achievements | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Add Tooltip for Items | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Bugfixes for Insta Tree | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |

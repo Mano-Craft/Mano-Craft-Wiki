@@ -9,10 +9,10 @@ Minecraft mods, texture packs, and source projects in one documentation hub. Thi
 [!ref Open project catalog](/projects/)
 
 <div class="mc-grid">
-<a class="mc-card" href="/Mano-Craft-Wiki/projects/creative-toggle/"><img src="https://mano-craft.github.io/Mano-Craft-Wiki/icons/creative-toggle.png" alt=""><span><strong>Creative Toggle</strong><small>Mod | fabric | 677 downloads</small></span></a>
-<a class="mc-card" href="/Mano-Craft-Wiki/projects/emeralds-plus/"><img src="https://mano-craft.github.io/Mano-Craft-Wiki/icons/emerald_upgrade.png" alt=""><span><strong>Emeralds Plus</strong><small>Mod | fabric | 567 downloads</small></span></a>
-<a class="mc-card" href="/Mano-Craft-Wiki/projects/creative-toggle-default-texture-pack/"><img src="https://mano-craft.github.io/Mano-Craft-Wiki/icons/creative-toggle.png" alt=""><span><strong>Creative Toggle Default Texture Pack</strong><small>Resource pack | minecraft | 136 downloads</small></span></a>
-<a class="mc-card" href="/Mano-Craft-Wiki/projects/emeralds-plus-default-texture-pack/"><img src="https://mano-craft.github.io/Mano-Craft-Wiki/icons/emerald_upgrade.png" alt=""><span><strong>Emeralds Plus Default Texture Pack</strong><small>Resource pack | minecraft | 141 downloads</small></span></a>
+<a class="mc-card" href="/Mano-Craft-Wiki/projects/creative-toggle/"><img src="https://mano-craft.github.io/Mano-Craft-Wiki/icons/creative-toggle.png" alt=""><span><strong>Creative Toggle</strong><small>Mod | fabric | 730 downloads</small></span></a>
+<a class="mc-card" href="/Mano-Craft-Wiki/projects/emeralds-plus/"><img src="https://mano-craft.github.io/Mano-Craft-Wiki/icons/emerald_upgrade.png" alt=""><span><strong>Emeralds Plus</strong><small>Mod | fabric | 785 downloads</small></span></a>
+<a class="mc-card" href="/Mano-Craft-Wiki/projects/creative-toggle-default-texture-pack/"><img src="https://mano-craft.github.io/Mano-Craft-Wiki/icons/creative-toggle.png" alt=""><span><strong>Creative Toggle Default Texture Pack</strong><small>Resource pack | minecraft | 146 downloads</small></span></a>
+<a class="mc-card" href="/Mano-Craft-Wiki/projects/emeralds-plus-default-texture-pack/"><img src="https://mano-craft.github.io/Mano-Craft-Wiki/icons/emerald_upgrade.png" alt=""><span><strong>Emeralds Plus Default Texture Pack</strong><small>Resource pack | minecraft | 173 downloads</small></span></a>
 </div>
 
 ## Overview
@@ -21,7 +21,7 @@ Minecraft mods, texture packs, and source projects in one documentation hub. Thi
 |---|---|
 | Modrinth projects | 5 |
 | GitHub repositories | 4 |
-| Total Modrinth downloads | 1521|
+| Total Modrinth downloads | 1834|
 
 ## Quick Links
 
