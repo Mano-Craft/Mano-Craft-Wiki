@@ -37,3 +37,13 @@ order: 120
 | Emerald Sword | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Emerald Armor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Emerald Upgrade | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+>>> Create the project
+Initialize a new project in your workspace.
+
+>>> Install dependencies
+Run the install command to fetch all required packages.
+
+>>> Start the server
+Launch the development server and verify it is running.
+>>>
