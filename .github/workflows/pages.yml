@@ -37,7 +37,7 @@ jobs:
         run: npm run refresh
 
       - name: Build Retype site
-        run: retype build
+        run: npm run build
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
