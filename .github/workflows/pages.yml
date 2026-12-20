@@ -36,11 +36,8 @@ jobs:
       - name: Refresh Modrinth download counts only
         run: npm run refresh
 
-      - name: Install Retype
-        run: npm install --global retypeapp
-
       - name: Build Retype site
-        run: retype build
+        run: npm run build
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
